@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오늘 할 일 관리</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>오늘 할 일</h1>
+      <p id="todayLabel"></p>
+    </header>
+
+    <section class="todo-input-area">
+      <form id="todoForm" autocomplete="off">
+        <input
+          id="todoInput"
+          type="text"
+          placeholder="오늘 할 일을 입력하세요"
+          maxlength="100"
+          required
+        >
+        <button type="submit">추가</button>
+      </form>
+    </section>
+
+    <section class="todo-controls">
+      <button id="clearCompletedBtn" type="button">완료 항목 삭제</button>
+    </section>
+
+    <section>
+      <ul id="todoList" class="todo-list" aria-live="polite"></ul>
+      <p id="emptyMessage" class="empty-message">아직 등록된 할 일이 없습니다.</p>
+    </section>
+
+    <footer class="app-footer">
+      <span id="taskCount">총 0개</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
